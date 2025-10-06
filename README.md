@@ -1,4 +1,4 @@
-# CoreEdge II Website
+# CoreEdge IT Website
 
 A static website built with HTML, Tailwind CSS, and Netlify CMS.
 
@@ -9,5 +9,6 @@ A static website built with HTML, Tailwind CSS, and Netlify CMS.
 3. Start adding content through the admin panel
 
 ## Development
+
 
 Open `index.html` in a browser or use a local server.
