@@ -1,0 +1,68 @@
+{
+  "page_title": "Our IT Services",
+  "page_description": "Comprehensive solutions tailored to your business requirements",
+  "services": [
+    {
+      "title": "Virtualization Solutions",
+      "description": "Transform your physical infrastructure into efficient virtual environments with our VMware, Hyper-V, and Citrix solutions.",
+      "icon": "virtualization",
+      "features": [
+        "Server virtualization and consolidation",
+        "Desktop virtualization (VDI implementation)",
+        "Application virtualization and containerization",
+        "Cloud migration and hybrid environment setup",
+        "Performance optimization and troubleshooting"
+      ]
+    },
+    {
+      "title": "Endpoint Detection & Response",
+      "description": "Advanced security solutions to detect, investigate, and respond to sophisticated cyber threats.",
+      "icon": "security",
+      "features": [
+        "24/7 threat monitoring and alerting",
+        "Behavior-based anomaly detection",
+        "Incident response planning and execution",
+        "Security awareness training for staff",
+        "Vulnerability assessment and remediation"
+      ]
+    }
+  ],
+  "service_packages": [
+    {
+      "name": "Essential",
+      "description": "For businesses needing basic IT support",
+      "price": "£499",
+      "popular": false,
+      "features": [
+        "Remote monitoring",
+        "Basic help desk support",
+        "Monthly health reports"
+      ]
+    },
+    {
+      "name": "Professional",
+      "description": "Comprehensive IT management",
+      "price": "£999",
+      "popular": true,
+      "features": [
+        "24/7 monitoring",
+        "Priority help desk",
+        "Weekly health reports",
+        "Patch management"
+      ]
+    },
+    {
+      "name": "Enterprise",
+      "description": "For mission-critical operations",
+      "price": "£1,999",
+      "popular": false,
+      "features": [
+        "Dedicated account manager",
+        "Daily health reports",
+        "Emergency onsite support",
+        "Security audits",
+        "Custom SLAs"
+      ]
+    }
+  ]
+}

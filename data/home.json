@@ -1,0 +1,24 @@
+{
+  "hero_title": "Enterprise IT Solutions That Scale With You",
+  "hero_description": "Delivering cutting-edge technology services to help your business stay secure, efficient, and competitive.",
+  "hero_btn1_text": "Our Services",
+  "hero_btn2_text": "Get In Touch",
+  "hero_bg_image": "/images/uploads/hero-bg.jpg",
+  "services_overview": [
+    {
+      "title": "Virtualization Solutions",
+      "description": "Maximize your infrastructure with our virtualization expertise, reducing costs while improving scalability and efficiency.",
+      "icon": "virtualization"
+    },
+    {
+      "title": "EDR Security",
+      "description": "Advanced Endpoint Detection and Response solutions to protect your business from modern cyber threats.",
+      "icon": "security"
+    },
+    {
+      "title": "Process Automation",
+      "description": "Custom scripts and tools to eliminate repetitive work and boost efficiency through intelligent automation.",
+      "icon": "automation"
+    }
+  ]
+}

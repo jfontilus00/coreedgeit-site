@@ -1,0 +1,2241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>CoreEdge IT - Enterprise Technology Solutions</title>
+    <meta name="description" content="CoreEdge IT provides enterprise-grade virtualization, EDR security, and managed IT services to businesses in Hertfordshire and beyond. IT solutions with Fortune 500 experience.">
+    <meta name="keywords" content="IT services, virtualization, EDR security, managed IT, cybersecurity, Bushey IT company, Hertfordshire IT support">
+    <meta name="author" content="CoreEdge IT">
+    
+    <!-- iOS Safari Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#2563eb">
+    
+    <!-- Android Chrome Meta Tags -->
+    <meta name="mobile-web-app-capable" content="yes">
+    
+    <link rel="canonical" href="https://www.coreedgeit.com">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="CoreEdge IT | Enterprise IT Solutions">
+    <meta property="og:description" content="Trusted IT services with real-world experience from media and enterprise backgrounds.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.coreedgeit.com">
+    <meta property="og:image" content="https://www.coreedgeit.com/images/social-preview.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CoreEdge IT | Enterprise IT Solutions">
+    <meta name="twitter:description" content="Trusted IT services with real-world experience from media and enterprise backgrounds.">
+    <meta name="twitter:image" content="https://www.coreedgeit.com/images/social-preview.jpg">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "CoreEdge IT",
+      "url": "https://www.coreedgeit.com",
+      "logo": "https://www.coreedgeit.com/images/logo.png",
+      "description": "Enterprise-grade virtualization, EDR security, and managed IT services",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "8 Bournehall",
+        "addressLocality": "Bushey",
+        "addressRegion": "Hertfordshire",
+        "postalCode": "WD23 3EA",
+        "addressCountry": "UK"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+44-20-7946-0958",
+        "contactType": "customer service",
+        "areaServed": "GB",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/coreedgeit"
+      ]
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        dark: '#1e293b',
+                        light: '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Base styles for better mobile experience */
+        * {
+            -webkit-tap-highlight-color: transparent;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .page.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #2563eb;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .nav-link.active::after {
+            width: 100%;
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        .sr-only:focus {
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: #2563eb;
+            color: white;
+            padding: 1rem;
+            z-index: 10000;
+            width: auto;
+            height: auto;
+            clip: auto;
+        }
+        
+        /* Mobile-specific improvements */
+        @media (max-width: 768px) {
+            .mobile-touch-target {
+                min-height: 44px;
+                min-width: 44px;
+            }
+            
+            /* Improve text readability on mobile */
+            .mobile-text-lg {
+                font-size: 1.125rem;
+                line-height: 1.75rem;
+            }
+            
+            /* Better spacing for mobile */
+            .mobile-section-padding {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+        }
+        
+        /* Fix for iOS form elements */
+        input, textarea, select {
+            -webkit-appearance: none;
+            border-radius: 0.5rem;
+        }
+        
+        /* Prevent zoom on focus for iOS */
+        @media (max-width: 768px) {
+            input[type="text"],
+            input[type="email"],
+            input[type="tel"],
+            textarea,
+            select {
+                font-size: 16px; /* Prevents zoom on focus in iOS */
+            }
+        }
+
+        /* Chatbot typing animation */
+        .typing-dots {
+            display: inline-block;
+        }
+        .typing-dots span {
+            animation: typing 1.4s infinite;
+            display: inline-block;
+        }
+        .typing-dots span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+        .typing-dots span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+        @keyframes typing {
+            0%, 60%, 100% { transform: translateY(0); }
+            30% { transform: translateY(-4px); }
+        }
+
+        /* Smooth transitions for chatbot */
+        .chat-message {
+            opacity: 0;
+            transform: translateY(10px);
+            animation: messageSlideIn 0.3s ease forwards;
+        }
+        @keyframes messageSlideIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Quick action button animations */
+        .quick-action {
+            transition: all 0.3s ease;
+        }
+        .quick-action:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-light font-sans antialiased">
+    <!-- Skip to main content - Accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <span class="text-xl sm:text-2xl font-bold text-dark">Core<span class="text-primary">Edge</span> IT</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="nav-link text-dark hover:text-primary transition mobile-touch-target py-2" data-page="home">Home</a>
+                    <a href="#" class="nav-link text-dark hover:text-primary transition mobile-touch-target py-2" data-page="services">Services</a>
+                    <a href="#" class="nav-link text-dark hover:text-primary transition mobile-touch-target py-2" data-page="automation">Automation</a>
+                    <a href="#" class="nav-link text-dark hover:text-primary transition mobile-touch-target py-2" data-page="blog">Blog</a>
+                    <a href="#" class="nav-link text-dark hover:text-primary transition mobile-touch-target py-2" data-page="about">About Us</a>
+                    <a href="#" class="nav-link text-dark hover:text-primary transition mobile-touch-target py-2" data-page="contact">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none mobile-touch-target p-2" id="mobile-menu-button" aria-label="Toggle mobile menu">
+                    <svg class="w-6 h-6 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Enhanced Mobile menu with better touch targets -->
+            <div class="md:hidden hidden py-2" id="mobile-menu">
+                <a href="#" class="block py-3 px-4 text-dark hover:text-primary transition mobile-text-lg border-b border-gray-100" data-page="home">Home</a>
+                <a href="#" class="block py-3 px-4 text-dark hover:text-primary transition mobile-text-lg border-b border-gray-100" data-page="services">Services</a>
+                <a href="#" class="block py-3 px-4 text-dark hover:text-primary transition mobile-text-lg border-b border-gray-100" data-page="automation">Automation</a>
+                <a href="#" class="block py-3 px-4 text-dark hover:text-primary transition mobile-text-lg border-b border-gray-100" data-page="blog">Blog</a>
+                <a href="#" class="block py-3 px-4 text-dark hover:text-primary transition mobile-text-lg border-b border-gray-100" data-page="about">About Us</a>
+                <a href="#" class="block py-3 px-4 text-dark hover:text-primary transition mobile-text-lg" data-page="contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <!-- Enhanced Hero Section for Mobile -->
+            <div class="bg-gradient-to-r from-primary to-blue-600 text-white py-16 sm:py-20">
+                <div class="container mx-auto px-4 sm:px-6 text-center">
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6 leading-tight">Enterprise IT Solutions That Scale With You</h1>
+                    <p class="text-lg sm:text-xl mb-6 sm:mb-8 max-w-3xl mx-auto leading-relaxed">Delivering cutting-edge technology services to help your business stay secure, efficient, and competitive.</p>
+                    <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
+                        <a href="#" class="bg-white text-primary font-semibold px-6 py-4 sm:py-3 rounded-lg shadow-lg hover:bg-gray-100 transition duration-300 mobile-text-lg mobile-touch-target text-center" data-page="services">Our Services</a>
+                        <a href="#" class="bg-transparent border-2 border-white font-semibold px-6 py-4 sm:py-3 rounded-lg hover:bg-white hover:text-primary transition duration-300 mobile-text-lg mobile-touch-target text-center" data-page="contact">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Overview with Mobile Optimization -->
+            <div class="py-12 sm:py-16 bg-white">
+                <div class="container mx-auto px-4 sm:px-6">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-center text-dark mb-8 sm:mb-12">Our Core Services</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                            <div class="text-primary mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 sm:h-10 sm:w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-3 text-dark">Virtualization Solutions</h3>
+                            <p class="text-gray-600 mobile-text-lg">Maximize your infrastructure with our virtualization expertise, reducing costs while improving scalability and efficiency.</p>
+                            <a href="#" class="inline-block mt-4 text-primary font-semibold hover:underline mobile-text-lg" data-page="services">Learn more →</a>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                            <div class="text-primary mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 sm:h-10 sm:w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-3 text-dark">EDR Security</h3>
+                            <p class="text-gray-600 mobile-text-lg">Advanced Endpoint Detection and Response solutions to protect your business from modern cyber threats.</p>
+                            <a href="#" class="inline-block mt-4 text-primary font-semibold hover:underline mobile-text-lg" data-page="services">Learn more →</a>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                            <div class="text-primary mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 sm:h-10 sm:w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-3 text-dark">Process Automation</h3>
+                            <p class="text-gray-600 mobile-text-lg">Custom scripts and tools to eliminate repetitive work and boost efficiency through intelligent automation.</p>
+                            <a href="#" class="inline-block mt-4 text-primary font-semibold hover:underline mobile-text-lg" data-page="automation">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="bg-dark text-white py-12 sm:py-16">
+                <div class="container mx-auto px-4 sm:px-6 text-center">
+                    <h2 class="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6">Ready to Transform Your IT Infrastructure?</h2>
+                    <p class="text-lg sm:text-xl mb-6 sm:mb-8 max-w-3xl mx-auto leading-relaxed">Let our team of experts assess your current setup and recommend the best solutions for your business needs.</p>
+                    <a href="#" class="bg-primary hover:bg-blue-700 text-white font-semibold px-6 py-4 sm:px-8 sm:py-3 rounded-lg shadow-lg transition duration-300 inline-block mobile-text-lg mobile-touch-target" data-page="contact">Schedule Consultation</a>
+                </div>
+            </div>
+
+            <!-- Enhanced Newsletter Section for Mobile -->
+            <div class="bg-gray-100 py-10 sm:py-12">
+                <div class="container mx-auto px-4 sm:px-6 max-w-4xl text-center">
+                    <h3 class="text-xl sm:text-2xl font-bold text-dark mb-4">IT Insights Newsletter</h3>
+                    <p class="text-gray-600 mb-6 mobile-text-lg">Subscribe to receive monthly updates on cybersecurity trends, virtualization tips, and IT best practices.</p>
+                    <form class="flex flex-col sm:flex-row gap-4 justify-center" id="newsletter-form" netlify name="newsletter" data-netlify="true" action="/success" method="POST">
+                        <input type="hidden" name="form-name" value="newsletter">
+                        <!-- Honeypot field for spam protection -->
+                        <div class="hidden">
+                            <label for="bot-field">Don't fill this out if you're human:</label>
+                            <input name="bot-field" id="bot-field">
+                        </div>
+                        <input type="email" name="email" placeholder="Your professional email address" required 
+                               class="w-full px-4 py-4 sm:py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent mobile-text-lg"
+                               aria-label="Email address for newsletter subscription">
+                        <button type="submit" class="bg-primary hover:bg-blue-700 text-white font-semibold px-6 py-4 sm:py-3 rounded-lg shadow-lg transition duration-300 whitespace-nowrap flex items-center justify-center mobile-text-lg mobile-touch-target w-full sm:w-auto">
+                            <span id="newsletter-text">Subscribe Now</span>
+                            <svg id="newsletter-spinner" class="hidden w-5 h-5 ml-2 text-white animate-spin" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                            </svg>
+                        </button>
+                    </form>
+                    <p class="text-sm text-gray-500 mt-4 mobile-text-lg">We send 1-2 newsletters per month. Unsubscribe anytime. <a href="/privacy-policy" class="text-primary hover:underline">Privacy Policy</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Page with Mobile Optimization -->
+        <section id="services" class="page">
+            <div class="py-12 sm:py-16 bg-white">
+                <div class="container mx-auto px-4 sm:px-6">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-dark mb-2">Our IT Services</h2>
+                    <p class="text-gray-600 mb-8 sm:mb-12 mobile-text-lg">Comprehensive solutions tailored to your business requirements</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+                        <!-- Service 1 -->
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                            <div class="flex items-start">
+                                <div class="text-primary mr-4">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-3 text-dark">Virtualization Solutions</h3>
+                                    <p class="text-gray-600 mb-4 mobile-text-lg">Transform your physical infrastructure into efficient virtual environments with our VMware, Hyper-V, and Citrix solutions.</p>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Server virtualization and consolidation</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Desktop virtualization (VDI implementation)</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Application virtualization and containerization</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Cloud migration and hybrid environment setup</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Performance optimization and troubleshooting</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Service 2 -->
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                            <div class="flex items-start">
+                                <div class="text-primary mr-4">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-3 text-dark">Endpoint Detection & Response</h3>
+                                    <p class="text-gray-600 mb-4 mobile-text-lg">Advanced security solutions to detect, investigate, and respond to sophisticated cyber threats.</p>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">24/7 threat monitoring and alerting</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Behavior-based anomaly detection</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Incident response planning and execution</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Security awareness training for staff</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Vulnerability assessment and remediation</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Service 3 -->
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                            <div class="flex items-start">
+                                <div class="text-primary mr-4">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-3 text-dark">Managed IT Services</h3>
+                                    <p class="text-gray-600 mb-4 mobile-text-lg">Proactive monitoring and management of your IT infrastructure to prevent issues before they occur.</p>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">24/7 network monitoring and alerting</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Patch management and system updates</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Backup and disaster recovery solutions</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Help desk support and ticketing system</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Regular health reports and recommendations</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Service 4 -->
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                            <div class="flex items-start">
+                                <div class="text-primary mr-4">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-3 text-dark">Network Security</h3>
+                                    <p class="text-gray-600 mb-4 mobile-text-lg">Comprehensive protection for your network infrastructure against internal and external threats.</p>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Firewall configuration and management</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Intrusion detection/prevention systems</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Secure VPN and remote access solutions</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Email security and spam filtering</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Network segmentation and access control</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service Packages with Mobile Optimization -->
+                    <div class="mt-12 sm:mt-16 bg-gray-50 rounded-xl p-6 sm:p-8">
+                        <h3 class="text-2xl font-semibold text-center text-dark mb-6 sm:mb-8">Service Packages</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                                <h4 class="text-lg font-bold text-primary mb-4">Essential</h4>
+                                <p class="text-gray-600 mb-4 mobile-text-lg">For businesses needing basic IT support</p>
+                                <p class="text-3xl font-bold text-dark mb-4">£499<span class="text-lg font-normal text-gray-500">/month</span></p>
+                                <ul class="space-y-3 mb-6">
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Remote monitoring</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Basic help desk support</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Monthly health reports</span>
+                                    </li>
+                                </ul>
+                                <a href="#" class="block text-center bg-gray-100 hover:bg-gray-200 text-dark font-medium px-4 py-3 rounded-lg transition mobile-text-lg mobile-touch-target" data-page="contact">Get Started</a>
+                            </div>
+                            
+                            <div class="bg-white p-6 rounded-xl shadow-lg border-2 border-primary relative">
+                                <div class="absolute top-0 right-0 bg-primary text-white text-xs font-bold px-3 py-1 rounded-bl-lg">MOST POPULAR</div>
+                                <h4 class="text-lg font-bold text-primary mb-4">Professional</h4>
+                                <p class="text-gray-600 mb-4 mobile-text-lg">Comprehensive IT management</p>
+                                <p class="text-3xl font-bold text-dark mb-4">£999<span class="text-lg font-normal text-gray-500">/month</span></p>
+                                <ul class="space-y-3 mb-6">
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">24/7 monitoring</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Priority help desk</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Weekly health reports</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Patch management</span>
+                                    </li>
+                                </ul>
+                                <a href="#" class="block text-center bg-primary hover:bg-blue-700 text-white font-medium px-4 py-3 rounded-lg transition mobile-text-lg mobile-touch-target" data-page="contact">Get Started</a>
+                            </div>
+                            
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                                <h4 class="text-lg font-bold text-primary mb-4">Enterprise</h4>
+                                <p class="text-gray-600 mb-4 mobile-text-lg">For mission-critical operations</p>
+                                <p class="text-3xl font-bold text-dark mb-4">£1,999<span class="text-lg font-normal text-gray-500">/month</span></p>
+                                <ul class="space-y-3 mb-6">
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Dedicated account manager</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Daily health reports</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Emergency onsite support</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Security audits</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Custom SLAs</span>
+                                    </li>
+                                </ul>
+                                <a href="#" class="block text-center bg-gray-100 hover:bg-gray-200 text-dark font-medium px-4 py-3 rounded-lg transition mobile-text-lg mobile-touch-target" data-page="contact">Get Started</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Automation Services Page with Mobile Optimization -->
+        <section id="automation" class="page">
+            <div class="py-12 sm:py-16 bg-white">
+                <div class="container mx-auto px-4 sm:px-6">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-dark mb-2">Process Automation Solutions</h2>
+                    <p class="text-gray-600 mb-8 sm:mb-12 mobile-text-lg">Transform repetitive tasks into efficient automated workflows with our custom solutions.</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+                        <!-- Automation Service 1 -->
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                            <div class="flex items-start">
+                                <div class="text-primary mr-4">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-3 text-dark">Custom Automation Development</h3>
+                                    <p class="text-gray-600 mb-4 mobile-text-lg">Tailored Python scripts and automation solutions designed specifically for your business processes.</p>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Eliminate manual data entry</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Reduce human error</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">24/7 process execution</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Automation Service 2 -->
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                            <div class="flex items-start">
+                                <div class="text-primary mr-4">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-3 text-dark">System Integration Automation</h3>
+                                    <p class="text-gray-600 mb-4 mobile-text-lg">Connect disparate systems and automate data flow between applications.</p>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">API integration development</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Database synchronization</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                            </svg>
+                                            <span class="mobile-text-lg">Legacy system modernization</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Custom Development Solutions Section -->
+                    <div class="mt-12 sm:mt-16 bg-gradient-to-r from-primary to-blue-600 text-white rounded-2xl p-6 sm:p-12">
+                        <h2 class="text-2xl sm:text-3xl font-bold mb-6">Custom Development Solutions</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+                            <div>
+                                <p class="text-lg sm:text-xl mb-6 leading-relaxed">When off-the-shelf solutions don't meet your unique requirements, we build custom automation tools from the ground up.</p>
+                                <ul class="space-y-4">
+                                    <li class="flex items-start">
+                                        <svg class="h-6 w-6 text-white mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Completely bespoke automation tools</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-6 w-6 text-white mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Tailored to your exact workflows</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-6 w-6 text-white mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Future-proof architecture</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="bg-white bg-opacity-20 p-6 rounded-xl">
+                                <h3 class="text-xl font-semibold mb-4">Our Development Process</h3>
+                                <ol class="list-decimal list-inside space-y-2 mobile-text-lg">
+                                    <li>Requirement analysis workshop</li>
+                                    <li>Proof-of-concept development</li>
+                                    <li>Iterative feedback cycles</li>
+                                    <li>Full implementation</li>
+                                    <li>Ongoing support & optimization</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case Study -->
+                    <div class="mt-12 sm:mt-16 bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="md:flex">
+                            <div class="md:w-1/2">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Manufacturing automation process showing efficiency improvements through custom software solutions" loading="lazy" class="w-full h-64 sm:h-full object-cover">
+                            </div>
+                            <div class="p-6 sm:p-8 md:w-1/2">
+                                <div class="uppercase tracking-wide text-sm text-primary font-semibold">Automation Success</div>
+                                <h3 class="text-xl sm:text-2xl font-bold text-dark mt-2 mb-4">How We Automated 80% of a Client's Manual Processes</h3>
+                                <p class="text-gray-600 mb-6 mobile-text-lg">A manufacturing client was spending 120 hours/week on manual data entry. Our custom automation solution:</p>
+                                <ul class="space-y-3 mb-6">
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Reduced manual work by 80%</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Eliminated 95% of data errors</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-5 w-5 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Saved £45,000 annually in labor costs</span>
+                                    </li>
+                                </ul>
+                                <a href="#" class="inline-block bg-primary hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-lg shadow-lg transition duration-300 mobile-text-lg mobile-touch-target" data-page="contact">Get Your Free Process Audit</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Page with Mobile Optimization -->
+        <section id="blog" class="page">
+            <div class="py-12 sm:py-16 bg-white">
+                <div class="container mx-auto px-4 sm:px-6">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-dark mb-2">CoreEdge IT Insights</h2>
+                    <p class="text-gray-600 mb-8 sm:mb-12 mobile-text-lg">Expert perspectives on IT trends, cybersecurity, and technology best practices</p>
+                    
+                    <!-- Featured Post -->
+                    <div class="bg-gradient-to-r from-primary to-blue-600 text-white rounded-2xl p-6 sm:p-8 mb-12 sm:mb-16">
+                        <div class="max-w-3xl">
+                            <span class="inline-block bg-white text-primary text-sm font-semibold px-3 py-1 rounded-full mb-4">Featured</span>
+                            <h3 class="text-2xl sm:text-3xl font-bold mb-4">The Future of Endpoint Security: Beyond Traditional Antivirus</h3>
+                            <p class="text-lg sm:text-xl mb-6 leading-relaxed">How EDR solutions are revolutionizing threat detection and response in the modern enterprise landscape.</p>
+                            <div class="flex items-center text-white text-sm">
+                                <span>October 15, 2023</span>
+                                <span class="mx-2">•</span>
+                                <span>8 min read</span>
+                                <span class="mx-2">•</span>
+                                <span>Cybersecurity</span>
+                            </div>
+                            <a href="#" class="inline-block bg-white text-primary font-semibold px-6 py-3 rounded-lg shadow-lg hover:bg-gray-100 transition duration-300 mt-6 mobile-text-lg mobile-touch-target">Read Full Article</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Posts Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                        <!-- Blog Post 1 -->
+                        <article class="bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition overflow-hidden">
+                            <div class="h-48 bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Virtualization technology trends" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center text-sm text-gray-500 mb-3">
+                                    <span>October 10, 2023</span>
+                                    <span class="mx-2">•</span>
+                                    <span>6 min read</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark mb-3">Virtualization Best Practices for 2024</h3>
+                                <p class="text-gray-600 mb-4 mobile-text-lg">Optimize your virtual infrastructure with these proven strategies for performance and cost efficiency.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="inline-block bg-primary bg-opacity-10 text-primary text-sm font-medium px-3 py-1 rounded-full">Virtualization</span>
+                                    <a href="#" class="text-primary font-semibold hover:underline mobile-text-lg">Read More →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 2 -->
+                        <article class="bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition overflow-hidden">
+                            <div class="h-48 bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="IT automation processes" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center text-sm text-gray-500 mb-3">
+                                    <span>October 5, 2023</span>
+                                    <span class="mx-2">•</span>
+                                    <span>5 min read</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark mb-3">Automating IT Operations: Where to Start</h3>
+                                <p class="text-gray-600 mb-4 mobile-text-lg">Practical guide to identifying and implementing automation opportunities in your IT environment.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="inline-block bg-primary bg-opacity-10 text-primary text-sm font-medium px-3 py-1 rounded-full">Automation</span>
+                                    <a href="#" class="text-primary font-semibold hover:underline mobile-text-lg">Read More →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 3 -->
+                        <article class="bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition overflow-hidden">
+                            <div class="h-48 bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Cloud migration strategies" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center text-sm text-gray-500 mb-3">
+                                    <span>September 28, 2023</span>
+                                    <span class="mx-2">•</span>
+                                    <span>7 min read</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark mb-3">Cloud Migration: Avoiding Common Pitfalls</h3>
+                                <p class="text-gray-600 mb-4 mobile-text-lg">Learn from real-world experiences to ensure a smooth transition to cloud infrastructure.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="inline-block bg-primary bg-opacity-10 text-primary text-sm font-medium px-3 py-1 rounded-full">Cloud</span>
+                                    <a href="#" class="text-primary font-semibold hover:underline mobile-text-lg">Read More →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 4 -->
+                        <article class="bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition overflow-hidden">
+                            <div class="h-48 bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Network security concepts" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center text-sm text-gray-500 mb-3">
+                                    <span>September 20, 2023</span>
+                                    <span class="mx-2">•</span>
+                                    <span>4 min read</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark mb-3">Zero Trust Architecture: Implementation Guide</h3>
+                                <p class="text-gray-600 mb-4 mobile-text-lg">Step-by-step approach to adopting Zero Trust principles in your organization's security strategy.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="inline-block bg-primary bg-opacity-10 text-primary text-sm font-medium px-3 py-1 rounded-full">Security</span>
+                                    <a href="#" class="text-primary font-semibold hover:underline mobile-text-lg">Read More →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 5 -->
+                        <article class="bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition overflow-hidden">
+                            <div class="h-48 bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Data analytics dashboard" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center text-sm text-gray-500 mb-3">
+                                    <span>September 15, 2023</span>
+                                    <span class="mx-2">•</span>
+                                    <span>6 min read</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark mb-3">Leveraging IT Analytics for Business Growth</h3>
+                                <p class="text-gray-600 mb-4 mobile-text-lg">How to transform IT data into actionable insights that drive strategic business decisions.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="inline-block bg-primary bg-opacity-10 text-primary text-sm font-medium px-3 py-1 rounded-full">Analytics</span>
+                                    <a href="#" class="text-primary font-semibold hover:underline mobile-text-lg">Read More →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 6 -->
+                        <article class="bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition overflow-hidden">
+                            <div class="h-48 bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="IT team collaboration" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center text-sm text-gray-500 mb-3">
+                                    <span>September 10, 2023</span>
+                                    <span class="mx-2">•</span>
+                                    <span>5 min read</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark mb-3">Building High-Performance IT Teams</h3>
+                                <p class="text-gray-600 mb-4 mobile-text-lg">Strategies for recruiting, developing, and retaining top IT talent in a competitive market.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="inline-block bg-primary bg-opacity-10 text-primary text-sm font-medium px-3 py-1 rounded-full">Leadership</span>
+                                    <a href="#" class="text-primary font-semibold hover:underline mobile-text-lg">Read More →</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Newsletter CTA -->
+                    <div class="mt-12 sm:mt-16 bg-gray-100 rounded-xl p-6 sm:p-8 text-center">
+                        <h3 class="text-xl sm:text-2xl font-bold text-dark mb-4">Stay Updated with IT Insights</h3>
+                        <p class="text-gray-600 mb-6 mobile-text-lg">Get the latest articles on IT trends, security updates, and technology best practices delivered to your inbox.</p>
+                        <a href="#" class="bg-primary hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-lg shadow-lg transition duration-300 inline-block mobile-text-lg mobile-touch-target" data-page="home">Subscribe to Newsletter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Page with Mobile Optimization -->
+        <section id="about" class="page">
+            <div class="py-12 sm:py-16 bg-white">
+                <div class="container mx-auto px-4 sm:px-6">
+                    <!-- Hero Section -->
+                    <div class="text-center mb-12 sm:mb-16">
+                        <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-dark mb-6 leading-tight">Trusted IT Leadership.<br>Real-World Experience.<br>Human-Centered Innovation.</h1>
+                        <p class="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">At CoreEdge IT, we bring enterprise-grade expertise to businesses that deserve more.</p>
+                    </div>
+
+                    <!-- Our Story -->
+                    <div class="flex flex-col md:flex-row items-center mb-16 sm:mb-20 gap-8 sm:gap-12">
+                        <div class="md:w-1/2">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" 
+                                 alt="CoreEdge IT team collaborating in modern office environment" 
+                                 loading="lazy"
+                                 class="rounded-xl shadow-lg w-full h-auto object-cover">
+                        </div>
+                        <div class="md:w-1/2">
+                            <h2 class="text-2xl sm:text-3xl font-bold text-dark mb-6">Our Journey</h2>
+                            <div class="space-y-4 text-gray-600">
+                                <p class="mobile-text-lg">Founded by industry veterans, CoreEdge IT began in the high-stakes media and broadcasting sector, supporting mission-critical operations for clients like NBC, BT, SES, Canal+, TF1, The Switch, and Eurovision.</p>
+                                <p class="mobile-text-lg">We've powered everything from the Olympics to live satellite broadcasts across continents - now we're bringing that same level of precision and technical excellence to businesses of all sizes.</p>
+                                <div class="bg-blue-50 border-l-4 border-primary p-4 italic mobile-text-lg">
+                                    "We saw a gap: smaller businesses lack access to expert-level IT guidance during digital transformation. So we built CoreEdge IT to change that."
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Why Choose Us -->
+                    <div class="bg-gray-50 rounded-2xl p-6 sm:p-12 mb-16 sm:mb-20">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-center text-dark mb-8 sm:mb-12">Why CoreEdge IT?</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                            <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                                <div class="text-primary text-4xl mb-4">💡</div>
+                                <h3 class="text-xl font-semibold mb-3 text-dark">Industry-Proven Expertise</h3>
+                                <p class="text-gray-600 mobile-text-lg">Our team comes from high-pressure environments where system failures aren't an option.</p>
+                            </div>
+                            <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                                <div class="text-primary text-4xl mb-4">⚡</div>
+                                <h3 class="text-xl font-semibold mb-3 text-dark">Human-Centered Approach</h3>
+                                <p class="text-gray-600 mobile-text-lg">We speak plain English, not tech jargon, and care about your business outcomes.</p>
+                            </div>
+                            <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                                <div class="text-primary text-4xl mb-4">🔒</div>
+                                <h3 class="text-xl font-semibold mb-3 text-dark">Enterprise-Grade Security</h3>
+                                <p class="text-gray-600 mobile-text-lg">Fortune 500-level protection scaled for growing businesses.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Team Section with Mobile Optimization -->
+                    <div class="mb-16 sm:mb-20">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-center text-dark mb-8 sm:mb-12">Meet The Leadership</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                            <!-- Team Member 1 -->
+                            <div class="bg-gray-50 p-6 rounded-xl text-center">
+                                <div class="w-24 h-24 sm:w-32 sm:h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-primary">
+                                    <img src="https://randomuser.me/api/portraits/men/42.jpg" alt="Jackson Fontilus - Co-Founder & Virtualization Specialist" loading="lazy" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark">Jackson Fontilus</h3>
+                                <p class="text-primary mb-2 mobile-text-lg">Co-Founder & Virtualization Specialist</p>
+                                <p class="text-gray-600 text-sm mobile-text-lg">15+ years in enterprise virtualization solutions with Fortune 500 experience</p>
+                            </div>
+                            <!-- Team Member 2 -->
+                            <div class="bg-gray-50 p-6 rounded-xl text-center">
+                                <div class="w-24 h-24 sm:w-32 sm:h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-primary">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Steven Young - Co-Founder & Solutions Architect" loading="lazy" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark">Steven Young</h3>
+                                <p class="text-primary mb-2 mobile-text-lg">Co-Founder & Solutions Architect</p>
+                                <p class="text-gray-600 text-sm mobile-text-lg">Broadcast systems expert with extensive media industry background</p>
+                            </div>
+                            <!-- Team Member 3 -->
+                            <div class="bg-gray-50 p-6 rounded-xl text-center">
+                                <div class="w-24 h-24 sm:w-32 sm:h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-primary">
+                                    <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Romain Rocher - Co-Founder & Cybersecurity Advisor" loading="lazy" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark">Romain Rocher</h3>
+                                <p class="text-primary mb-2 mobile-text-lg">Co-Founder & Cybersecurity Advisor</p>
+                                <p class="text-gray-600 text-sm mobile-text-lg">DevSecOps advocate and certified penetration testing specialist</p>
+                            </div>
+                            <!-- Team Member 4 -->
+                            <div class="bg-gray-50 p-6 rounded-xl text-center">
+                                <div class="w-24 h-24 sm:w-32 sm:h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-primary">
+                                    <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Sam Sedicias - Head of Project Delivery" loading="lazy" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark">Sam Sedicias</h3>
+                                <p class="text-primary mb-2 mobile-text-lg">Head of Project Delivery</p>
+                                <p class="text-gray-600 text-sm mobile-text-lg">Former media project manager with extensive large-scale deployment experience</p>
+                            </div>
+                            <!-- Team Member 5 -->
+                            <div class="bg-gray-50 p-6 rounded-xl text-center">
+                                <div class="w-24 h-24 sm:w-32 sm:h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-primary">
+                                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Elise Moreau - Client Relations Director" loading="lazy" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark">Elise Moreau</h3>
+                                <p class="text-primary mb-2 mobile-text-lg">Client Relations Director</p>
+                                <p class="text-gray-600 text-sm mobile-text-lg">Bilingual account management specialist focused on client success</p>
+                            </div>
+                            <!-- Team Member 6 -->
+                            <div class="bg-gray-50 p-6 rounded-xl text-center">
+                                <div class="w-24 h-24 sm:w-32 sm:h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-primary">
+                                    <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Daniel Wu - Data & Reporting Specialist" loading="lazy" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="text-xl font-semibold text-dark">Daniel Wu</h3>
+                                <p class="text-primary mb-2 mobile-text-lg">Data & Reporting Specialist</p>
+                                <p class="text-gray-600 text-sm mobile-text-lg">Advanced analytics and automated infrastructure reporting expert</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Our Vision -->
+                    <div class="bg-gradient-to-r from-primary to-blue-600 text-white rounded-2xl p-6 sm:p-12">
+                        <h2 class="text-2xl sm:text-3xl font-bold mb-6 sm:mb-8">Our Vision</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+                            <div>
+                                <p class="text-lg sm:text-xl mb-6 leading-relaxed">To help growing businesses modernize and secure their infrastructure without stress.</p>
+                                <ul class="space-y-4">
+                                    <li class="flex items-start">
+                                        <svg class="h-6 w-6 text-white mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Full virtualization and cloud migration</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-6 w-6 text-white mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">24/7 cybersecurity monitoring</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="h-6 w-6 text-white mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="mobile-text-lg">Automated infrastructure health reporting</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="bg-white bg-opacity-20 p-6 rounded-xl">
+                                <h3 class="text-xl font-semibold mb-4">Transparent Operations</h3>
+                                <p class="mobile-text-lg">We deliver weekly or daily health reports to keep your infrastructure transparent and secure — giving you peace of mind to focus on growing your business.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page with Mobile Optimization -->
+        <section id="contact" class="page">
+            <div class="py-12 sm:py-16 bg-white">
+                <div class="container mx-auto px-4 sm:px-6">
+                    <div class="text-center mb-12 sm:mb-16">
+                        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-dark mb-4">Let's Talk About Your IT Needs</h2>
+                        <p class="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">Whether you have a question about our services or need a consultation, our team is ready to help.</p>
+                    </div>
+                    
+                    <div class="flex flex-col lg:flex-row gap-8 sm:gap-12">
+                        <!-- Contact Info -->
+                        <div class="lg:w-1/3">
+                            <div class="bg-gray-50 p-6 sm:p-8 rounded-xl shadow-sm">
+                                <h3 class="text-xl sm:text-2xl font-semibold text-dark mb-6">Contact Information</h3>
+                                
+                                <div class="space-y-6">
+                                    <div class="flex items-start">
+                                        <div class="bg-primary bg-opacity-10 p-3 rounded-lg mr-4">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-dark mb-1 mobile-text-lg">Phone</h4>
+                                            <p class="text-gray-600 mobile-text-lg">(020) 7946 0958</p>
+                                            <p class="text-sm text-gray-500 mt-1 mobile-text-lg">24/7 emergency support available for managed clients</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <div class="bg-primary bg-opacity-10 p-3 rounded-lg mr-4">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-dark mb-1 mobile-text-lg">Email</h4>
+                                            <p class="text-gray-600 mobile-text-lg">info@coreedgeit.com</p>
+                                            <p class="text-sm text-gray-500 mt-1 mobile-text-lg">Typically respond within 1 business day</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <div class="bg-primary bg-opacity-10 p-3 rounded-lg mr-4">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-dark mb-1 mobile-text-lg">Headquarters</h4>
+                                            <p class="text-gray-600 mobile-text-lg">8 Bournehall, Bushey<br>Hertfordshire WD23 3EA<br>United Kingdom</p>
+                                            <a href="https://maps.google.com?q=8+Bournehall,+Bushey,+Hertfordshire+WD23+3EA" target="_blank" class="text-primary text-sm inline-block mt-2 mobile-text-lg">Get Directions →</a>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <div class="bg-primary bg-opacity-10 p-3 rounded-lg mr-4">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-dark mb-1 mobile-text-lg">Business Hours</h4>
+                                            <p class="text-gray-600 mobile-text-lg">Monday - Friday: 8:00 AM - 6:00 PM GMT<br>Weekends: Emergency support only</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Form -->
+                        <div class="lg:w-2/3">
+                            <div class="bg-gray-50 p-6 sm:p-8 rounded-xl shadow-sm h-full">
+                                <h3 class="text-xl sm:text-2xl font-semibold text-dark mb-6">Send Us a Message</h3>
+                                <form id="contactForm" class="space-y-6" netlify name="contact" data-netlify="true" action="/success" method="POST">
+                                    <input type="hidden" name="form-name" value="contact">
+                                    <div class="hidden">
+                                        <label for="bot-field">Don't fill this out if you're human:</label>
+                                        <input name="bot-field" id="bot-field">
+                                    </div>
+                                    
+                                    <!-- Email routing fields -->
+                                    <input type="hidden" name="_replyto" value="info@coreedgeit.com">
+                                    <input type="hidden" name="_subject" value="New Contact Form Submission - CoreEdge IT">
+                                    
+                                    <div id="form-feedback" class="hidden p-4 rounded-lg mb-4 mobile-text-lg"></div>
+                                    
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                                        <div>
+                                            <label for="name" class="block text-gray-700 font-medium mb-2 mobile-text-lg">Name *</label>
+                                            <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent mobile-text-lg" required>
+                                        </div>
+                                        <div>
+                                            <label for="email" class="block text-gray-700 font-medium mb-2 mobile-text-lg">Email *</label>
+                                            <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent mobile-text-lg" required>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                                        <div>
+                                            <label for="phone" class="block text-gray-700 font-medium mb-2 mobile-text-lg">Phone</label>
+                                            <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent mobile-text-lg">
+                                        </div>
+                                        <div>
+                                            <label for="company" class="block text-gray-700 font-medium mb-2 mobile-text-lg">Company</label>
+                                            <input type="text" id="company" name="company" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent mobile-text-lg">
+                                        </div>
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="service" class="block text-gray-700 font-medium mb-2 mobile-text-lg">Service Interest</label>
+                                        <select id="service" name="service" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent mobile-text-lg">
+                                            <option value="">Select a service</option>
+                                            <option value="virtualization">Virtualization Solutions</option>
+                                            <option value="edr">EDR Security</option>
+                                            <option value="managed">Managed Services</option>
+                                            <option value="network">Network Security</option>
+                                            <option value="automation">Process Automation</option>
+                                            <option value="consultation">General Consultation</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="message" class="block text-gray-700 font-medium mb-2 mobile-text-lg">Message *</label>
+                                        <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent mobile-text-lg" required></textarea>
+                                    </div>
+                                    
+                                    <div class="flex items-center">
+                                        <input type="checkbox" id="consent" name="consent" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded" required>
+                                        <label for="consent" class="ml-2 block text-sm text-gray-700 mobile-text-lg">
+                                            I consent to CoreEdge IT contacting me about my inquiry *
+                                        </label>
+                                    </div>
+                                    
+                                    <button type="submit" class="w-full bg-primary hover:bg-blue-700 text-white font-semibold px-6 py-4 rounded-lg shadow-lg transition duration-300 flex items-center justify-center mobile-text-lg mobile-touch-target">
+                                        <span id="submit-text">Send Message</span>
+                                        <svg id="submit-spinner" class="hidden w-5 h-5 ml-2 text-white animate-spin" fill="none" viewBox="0 0 24 24">
+                                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                        </svg>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Section -->
+                    <div class="mt-12 sm:mt-16 bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="h-80 sm:h-96 w-full">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2479.434366371287!2d-0.3603904233154725!3d51.64285807964048!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48766a5c6c9e4c3d%3A0x3b3b3b3b3b3b3b3b!2s8%20Bournehall%20Ave%2C%20Bushey%20WD23%203EA%2C%20UK!5e0!3m2!1sen!2suk!4v1234567890" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="CoreEdge IT Location Map">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Enhanced Footer for Mobile -->
+    <footer class="bg-dark text-white py-10 sm:py-12">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <span class="text-xl sm:text-2xl font-bold">Core<span class="text-primary">Edge</span> IT</span>
+                    <p class="mt-4 text-gray-400 max-w-xs mobile-text-lg">Enterprise technology solutions designed to help your business grow securely and efficiently.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 mobile-text-lg">Quick Links</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="home">Home</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="services">Services</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="automation">Automation</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="blog">Blog</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="about">About Us</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 mobile-text-lg">Services</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="services">Virtualization</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="services">EDR Solutions</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="services">Managed IT</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="services">Network Security</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition mobile-text-lg" data-page="automation">Process Automation</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 mobile-text-lg">Legal</h4>
+                        <ul class="space-y-2">
+                            <li><a href="/privacy-policy" class="text-gray-400 hover:text-white transition mobile-text-lg">Privacy Policy</a></li>
+                            <li><a href="/terms-of-service" class="text-gray-400 hover:text-white transition mobile-text-lg">Terms of Service</a></li>
+                            <li><a href="/cookie-policy" class="text-gray-400 hover:text-white transition mobile-text-lg">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 mobile-text-lg">Connect</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white transition mobile-touch-target p-2">
+                                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition mobile-touch-target p-2">
+                                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition mobile-touch-target p-2">
+                                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition mobile-touch-target p-2">
+                                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 sm:mt-12 pt-6 sm:pt-8 text-center text-gray-400">
+                <p class="mobile-text-lg">&copy; 2023 CoreEdge IT. All rights reserved. | <a href="/privacy-policy" class="hover:text-white transition">Privacy Policy</a> | <a href="/terms-of-service" class="hover:text-white transition">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SOPHISTICATED ENHANCED CHATBOT -->
+    <div class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50">
+        <button id="chatbot-toggle" class="bg-primary text-white rounded-full p-4 shadow-lg hover:bg-blue-700 transition mobile-touch-target" aria-label="Open chat assistant">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 sm:h-8 sm:w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+        </button>
+        <div id="chatbot-window" class="hidden absolute bottom-16 sm:bottom-20 right-0 w-80 max-w-[90vw] sm:w-96 bg-white rounded-lg shadow-xl border border-gray-200 overflow-hidden">
+            <div class="bg-primary text-white p-4 font-semibold mobile-text-lg flex justify-between items-center">
+                <span>CoreEdge IT Assistant</span>
+                <button id="chatbot-close" class="text-white hover:text-gray-200 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="chatbot-messages" class="h-80 overflow-y-auto p-4 space-y-4 mobile-text-lg">
+                <div class="chat-message">
+                    <div class="inline-block bg-blue-100 rounded-lg px-4 py-2 max-w-[85%]">
+                        <p>Hello! I'm your CoreEdge IT assistant. I can help you with:</p>
+                        <div class="mt-2 space-y-1">
+                            <div class="flex items-center">
+                                <span class="w-2 h-2 bg-primary rounded-full mr-2"></span>
+                                <span>Service information & pricing</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="w-2 h-2 bg-primary rounded-full mr-2"></span>
+                                <span>Technical specifications</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="w-2 h-2 bg-primary rounded-full mr-2"></span>
+                                <span>Process & implementation</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="w-2 h-2 bg-primary rounded-full mr-2"></span>
+                                <span>Booking consultations</span>
+                            </div>
+                        </div>
+                        <p class="mt-2">What would you like to know about our IT services?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="p-4 border-t bg-gray-50">
+                <div id="quick-actions" class="flex flex-wrap gap-2 mb-3">
+                    <!-- Quick actions will be dynamically inserted here -->
+                </div>
+                <div class="flex space-x-2">
+                    <input type="text" id="chatbot-input" placeholder="Ask about our services..." class="flex-1 px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary mobile-text-lg">
+                    <button id="chatbot-send" class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition mobile-touch-target">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Enhanced mobile JavaScript with sophisticated chatbot
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle with better touch handling
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuButton.addEventListener('click', function(e) {
+                e.stopPropagation();
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!mobileMenu.contains(e.target) && !mobileMenuButton.contains(e.target)) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+            
+            // Close mobile menu when a link is clicked
+            document.querySelectorAll('#mobile-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+            
+            // Prevent body scroll when mobile menu is open
+            mobileMenuButton.addEventListener('click', function() {
+                document.body.style.overflow = mobileMenu.classList.contains('hidden') ? 'auto' : 'hidden';
+            });
+            
+            // Page navigation with smooth scrolling for mobile
+            const navLinks = document.querySelectorAll('[data-page]');
+            
+            function showPage(pageId) {
+                // Hide all pages
+                document.querySelectorAll('.page').forEach(page => {
+                    page.classList.remove('active');
+                });
+                
+                // Show selected page
+                const targetPage = document.getElementById(pageId);
+                if (targetPage) {
+                    targetPage.classList.add('active');
+                }
+                
+                // Update active nav link
+                document.querySelectorAll('.nav-link').forEach(navLink => {
+                    navLink.classList.remove('active');
+                });
+                
+                const activeNavLink = document.querySelector(`[data-page="${pageId}"]`);
+                if (activeNavLink) {
+                    activeNavLink.classList.add('active');
+                }
+                
+                // Close mobile menu if open
+                mobileMenu.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+                
+                // Smooth scroll to top
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const pageId = this.getAttribute('data-page');
+                    showPage(pageId);
+                });
+            });
+            
+            // Set home as active page on load
+            showPage('home');
+            
+            // SOPHISTICATED CHATBOT IMPLEMENTATION
+            const chatbotToggle = document.getElementById('chatbot-toggle');
+            const chatbotWindow = document.getElementById('chatbot-window');
+            const chatbotClose = document.getElementById('chatbot-close');
+            const chatbotMessages = document.getElementById('chatbot-messages');
+            const chatbotInput = document.getElementById('chatbot-input');
+            const chatbotSend = document.getElementById('chatbot-send');
+            const quickActions = document.getElementById('quick-actions');
+
+            // Conversation state management
+            let conversationState = {
+                currentTopic: null,
+                userInterests: [],
+                conversationHistory: [],
+                currentStep: null,
+                waitingForResponse: false
+            };
+
+            // Enhanced knowledge base with context-aware responses
+            const chatbotKnowledge = {
+                // Greetings and basic interactions
+                greetings: {
+                    patterns: [
+                        'hello', 'hi', 'hey', 'good morning', 'good afternoon', 
+                        'good evening', 'hi there', 'hello there'
+                    ],
+                    response: "Hello! I'm your CoreEdge IT assistant. I can help you with service information, pricing, technical details, or booking consultations. What would you like to know?",
+                    quickActions: ['Services', 'Pricing', 'Contact', 'Process']
+                },
+
+                // Services with detailed context
+                services: {
+                    patterns: [
+                        'services', 'what do you offer', 'offerings', 'what services',
+                        'solutions', 'technologies', 'what can you do', 'help with'
+                    ],
+                    response: "We offer comprehensive IT services across four main areas:",
+                    detailedResponse: `
+                        <div class="space-y-3">
+                            <div class="flex items-start">
+                                <span class="text-primary mr-2">•</span>
+                                <div>
+                                    <strong>Virtualization Solutions</strong><br>
+                                    Server/desktop virtualization, cloud migration, VDI implementation
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-primary mr-2">•</span>
+                                <div>
+                                    <strong>EDR Security</strong><br>
+                                    Endpoint protection, threat monitoring, incident response
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-primary mr-2">•</span>
+                                <div>
+                                    <strong>Managed IT Services</strong><br>
+                                    24/7 monitoring, help desk, patch management, backups
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-primary mr-2">•</span>
+                                <div>
+                                    <strong>Process Automation</strong><br>
+                                    Custom scripts, workflow automation, system integration
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mt-3">Which service are you most interested in?</p>
+                    `,
+                    quickActions: ['Virtualization', 'Security', 'Managed IT', 'Automation', 'Pricing']
+                },
+
+                // Virtualization with technical depth
+                virtualization: {
+                    patterns: [
+                        'virtualization', 'vmware', 'hyper-v', 'citrix', 'vdi',
+                        'server virtualization', 'desktop virtualization', 'cloud migration',
+                        'virtual machines', 'vm', 'virtual environment'
+                    ],
+                    response: "Our virtualization expertise helps businesses maximize infrastructure efficiency:",
+                    detailedResponse: `
+                        <div class="space-y-2">
+                            <p><strong>Key Solutions:</strong></p>
+                            <div class="grid grid-cols-1 gap-2">
+                                <div class="flex items-center">
+                                    <span class="w-2 h-2 bg-primary rounded-full mr-2"></span>
+                                    <span>Server consolidation & cost reduction</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="w-2 h-2 bg-primary rounded-full mr-2"></span>
+                                    <span>VDI for remote workforce</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="w-2 h-2 bg-primary rounded-full mr-2"></span>
+                                    <span>Cloud migration & hybrid setups</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="w-2 h-2 bg-primary rounded-full mr-2"></span>
+                                    <span>Application containerization</span>
+                                </div>
+                            </div>
+                            <p class="mt-2"><strong>Technologies:</strong> VMware, Hyper-V, Citrix, Docker, Kubernetes</p>
+                            <p class="mt-2">Would you like details on implementation, costs, or specific use cases?</p>
+                        </div>
+                    `,
+                    quickActions: ['Implementation', 'Costs', 'Use Cases', 'Technologies', 'Back to Services']
+                },
+
+                // Security with threat intelligence
+                security: {
+                    patterns: [
+                        'security', 'edr', 'cybersecurity', 'endpoint', 'threat',
+                        'protection', 'ransomware', 'malware', 'firewall', 'vpn',
+                        'network security', 'data protection'
+                    ],
+                    response: "Our EDR security provides advanced protection against modern threats:",
+                    detailedResponse: `
+                        <div class="space-y-3">
+                            <div>
+                                <strong>🛡️ Comprehensive Protection:</strong>
+                                <div class="mt-1 space-y-1">
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>24/7 threat monitoring & alerting</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Behavior-based anomaly detection</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Rapid incident response</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Staff security training</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <strong>🎯 Key Benefits:</strong>
+                                <div class="mt-1 space-y-1">
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Protection against ransomware & zero-day threats</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Compliance with industry regulations</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Reduced risk of data breaches</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="mt-2">Are you concerned about specific threats or compliance requirements?</p>
+                        </div>
+                    `,
+                    quickActions: ['Threat Protection', 'Compliance', 'Pricing', 'Implementation', 'Back to Services']
+                },
+
+                // Pricing with contextual packages
+                pricing: {
+                    patterns: [
+                        'pricing', 'cost', 'price', 'how much', 'rates',
+                        'budget', 'expensive', 'affordable', 'packages',
+                        'how much does it cost', 'pricing plans'
+                    ],
+                    response: "We offer tiered pricing to match different business needs:",
+                    detailedResponse: `
+                        <div class="space-y-4">
+                            <div class="bg-white p-3 rounded-lg border border-gray-200">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <strong class="text-primary">Essential</strong>
+                                        <p class="text-sm text-gray-600">Basic IT support</p>
+                                    </div>
+                                    <span class="font-bold">£499<span class="text-sm font-normal text-gray-500">/month</span></span>
+                                </div>
+                                <ul class="mt-2 space-y-1 text-sm">
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Remote monitoring</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Basic help desk</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Monthly reports</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-white p-3 rounded-lg border-2 border-primary">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <strong class="text-primary">Professional</strong>
+                                        <p class="text-sm text-gray-600">Full management</p>
+                                    </div>
+                                    <span class="font-bold">£999<span class="text-sm font-normal text-gray-500">/month</span></span>
+                                </div>
+                                <ul class="mt-2 space-y-1 text-sm">
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>24/7 monitoring</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Priority help desk</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Weekly reports</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Patch management</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-white p-3 rounded-lg border border-gray-200">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <strong class="text-primary">Enterprise</strong>
+                                        <p class="text-sm text-gray-600">Mission-critical</p>
+                                    </div>
+                                    <span class="font-bold">£1,999<span class="text-sm font-normal text-gray-500">/month</span></span>
+                                </div>
+                                <ul class="mt-2 space-y-1 text-sm">
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Dedicated manager</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Daily reports</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Emergency onsite</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Security audits</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <svg class="h-4 w-4 text-primary mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span>Custom SLAs</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p class="mt-3">Which package best matches your business needs?</p>
+                    `,
+                    quickActions: ['Essential', 'Professional', 'Enterprise', 'Custom Quote', 'Back to Services']
+                },
+
+                // Contact information
+                contact: {
+                    patterns: [
+                        'contact', 'get in touch', 'reach', 'phone', 'email',
+                        'address', 'location', 'speak to someone', 'talk to sales'
+                    ],
+                    response: "Here's how you can reach us:",
+                    detailedResponse: `
+                        <div class="space-y-3">
+                            <div class="flex items-start">
+                                <div class="bg-primary bg-opacity-10 p-2 rounded-lg mr-3">
+                                    <svg class="h-5 w-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>Phone</strong><br>
+                                    (020) 7946 0958<br>
+                                    <span class="text-sm text-gray-600">24/7 emergency support for managed clients</span>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-primary bg-opacity-10 p-2 rounded-lg mr-3">
+                                    <svg class="h-5 w-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>Email</strong><br>
+                                    info@coreedgeit.com<br>
+                                    <span class="text-sm text-gray-600">Typically respond within 1 business day</span>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-primary bg-opacity-10 p-2 rounded-lg mr-3">
+                                    <svg class="h-5 w-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>Headquarters</strong><br>
+                                    8 Bournehall, Bushey<br>
+                                    Hertfordshire WD23 3EA<br>
+                                    United Kingdom
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mt-3">Would you like to schedule a consultation or have a specific question?</p>
+                    `,
+                    quickActions: ['Schedule Consultation', 'Email Us', 'Call Us', 'Back to Services']
+                },
+
+                // Process and implementation
+                process: {
+                    patterns: [
+                        'process', 'implementation', 'get started', 'how it works',
+                        'timeline', 'steps', 'procedure', 'onboarding'
+                    ],
+                    response: "Our implementation process is designed for smooth transitions:",
+                    detailedResponse: `
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="bg-primary text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 flex-shrink-0">1</div>
+                                <div>
+                                    <strong>Discovery & Assessment</strong><br>
+                                    We analyze your current infrastructure and identify improvement opportunities
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-primary text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 flex-shrink-0">2</div>
+                                <div>
+                                    <strong>Solution Design</strong><br>
+                                    We create a tailored plan with clear objectives and timelines
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-primary text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 flex-shrink-0">3</div>
+                                <div>
+                                    <strong>Implementation</strong><br>
+                                    Our experts deploy the solution with minimal disruption
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-primary text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 flex-shrink-0">4</div>
+                                <div>
+                                    <strong>Testing & Optimization</strong><br>
+                                    We ensure everything works perfectly and make adjustments
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-primary text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 flex-shrink-0">5</div>
+                                <div>
+                                    <strong>Ongoing Support</strong><br>
+                                    We provide continuous monitoring and proactive maintenance
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mt-3">Typical implementation timelines range from 2-8 weeks depending on complexity.</p>
+                    `,
+                    quickActions: ['Timeline Details', 'Get Assessment', 'Case Studies', 'Back to Services']
+                },
+
+                // Automation services
+                automation: {
+                    patterns: [
+                        'automation', 'scripts', 'python', 'workflow', 'process automation',
+                        'custom development', 'automate', 'efficiency'
+                    ],
+                    response: "Our automation services eliminate repetitive tasks and boost efficiency:",
+                    detailedResponse: `
+                        <div class="space-y-3">
+                            <div>
+                                <strong>Custom Automation Solutions:</strong>
+                                <div class="mt-1 space-y-1">
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Python script development</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Workflow automation</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>System integration</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Legacy system modernization</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <strong>Typical Use Cases:</strong>
+                                <div class="mt-1 space-y-1">
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Data entry & reporting automation</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Backup & maintenance scripts</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>API integration between systems</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-primary mr-2">•</span>
+                                        <span>Custom monitoring & alerting</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Pricing:</strong> Typically £75-150/hour or fixed-price projects based on scope</p>
+                        </div>
+                        <p class="mt-3">What type of process would you like to automate?</p>
+                    `,
+                    quickActions: ['Process Audit', 'Use Cases', 'Pricing', 'Back to Services']
+                }
+            };
+
+            // Enhanced matching system with confidence scoring
+            function findBestMatch(userInput) {
+                const input = userInput.toLowerCase().trim();
+                let bestMatch = null;
+                let highestScore = 0;
+
+                // Check each category
+                Object.keys(chatbotKnowledge).forEach(category => {
+                    const knowledge = chatbotKnowledge[category];
+                    
+                    // Check for exact matches first
+                    knowledge.patterns.forEach(pattern => {
+                        if (input === pattern) {
+                            bestMatch = category;
+                            highestScore = 100; // Perfect match
+                        }
+                    });
+                    
+                    // If no exact match, check for partial matches
+                    if (highestScore < 100) {
+                        knowledge.patterns.forEach(pattern => {
+                            if (input.includes(pattern) && pattern.length > 3) {
+                                const score = (pattern.length / input.length) * 100;
+                                if (score > highestScore) {
+                                    highestScore = score;
+                                    bestMatch = category;
+                                }
+                            }
+                        });
+                    }
+                });
+
+                // If no good match found, return default
+                if (highestScore < 30) {
+                    return {
+                        category: 'default',
+                        response: "I'm not sure I understand. Could you try asking about our services, pricing, contact information, or implementation process?",
+                        quickActions: ['Services', 'Pricing', 'Contact', 'Process']
+                    };
+                }
+
+                return {
+                    category: bestMatch,
+                    response: chatbotKnowledge[bestMatch].detailedResponse || chatbotKnowledge[bestMatch].response,
+                    quickActions: chatbotKnowledge[bestMatch].quickActions
+                };
+            }
+
+            // Chatbot UI functions
+            function addMessage(message, isUser = false) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `chat-message ${isUser ? 'text-right' : ''}`;
+                
+                const bubble = document.createElement('div');
+                bubble.className = `inline-block rounded-lg px-4 py-2 max-w-[85%] ${
+                    isUser ? 'bg-gray-200 text-gray-800' : 'bg-blue-100'
+                }`;
+                bubble.innerHTML = message;
+                
+                messageDiv.appendChild(bubble);
+                chatbotMessages.appendChild(messageDiv);
+                chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+            }
+
+            function showTypingIndicator() {
+                const typingDiv = document.createElement('div');
+                typingDiv.className = 'chat-message';
+                typingDiv.id = 'typing-indicator';
+                
+                const bubble = document.createElement('div');
+                bubble.className = 'inline-block bg-blue-100 rounded-lg px-4 py-2';
+                bubble.innerHTML = '<div class="typing-dots"><span>.</span><span>.</span><span>.</span></div>';
+                
+                typingDiv.appendChild(bubble);
+                chatbotMessages.appendChild(typingDiv);
+                chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+                
+                return typingDiv;
+            }
+
+            function removeTypingIndicator() {
+                const typingIndicator = document.getElementById('typing-indicator');
+                if (typingIndicator) {
+                    typingIndicator.remove();
+                }
+            }
+
+            function updateQuickActions(actions) {
+                quickActions.innerHTML = '';
+                
+                actions.forEach(action => {
+                    const button = document.createElement('button');
+                    button.className = 'quick-action bg-white border border-gray-300 text-sm px-3 py-1 rounded-lg hover:bg-primary hover:text-white transition mobile-text-lg';
+                    button.textContent = action;
+                    button.addEventListener('click', () => {
+                        chatbotInput.value = action;
+                        handleChatbotSubmit();
+                    });
+                    quickActions.appendChild(button);
+                });
+            }
+
+            // Chatbot interaction handler
+            function handleChatbotSubmit() {
+                const userInput = chatbotInput.value.trim();
+                if (!userInput) return;
+                
+                // Add user message
+                addMessage(userInput, true);
+                chatbotInput.value = '';
+                
+                // Show typing indicator
+                const typingIndicator = showTypingIndicator();
+                
+                // Simulate processing delay
+                setTimeout(() => {
+                    removeTypingIndicator();
+                    
+                    // Find best response
+                    const match = findBestMatch(userInput);
+                    
+                    // Add bot response
+                    addMessage(match.response);
+                    
+                    // Update quick actions
+                    updateQuickActions(match.quickActions);
+                    
+                    // Update conversation state
+                    conversationState.currentTopic = match.category;
+                    conversationState.conversationHistory.push({
+                        user: userInput,
+                        bot: match.response,
+                        timestamp: new Date()
+                    });
+                }, 1000 + Math.random() * 1000); // Random delay between 1-2 seconds
+            }
+
+            // Chatbot event listeners
+            if (chatbotToggle && chatbotWindow) {
+                chatbotToggle.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    chatbotWindow.classList.toggle('hidden');
+                    if (!chatbotWindow.classList.contains('hidden')) {
+                        chatbotInput.focus();
+                    }
+                });
+
+                chatbotClose.addEventListener('click', () => {
+                    chatbotWindow.classList.add('hidden');
+                });
+
+                // Close chatbot when clicking outside
+                document.addEventListener('click', function(e) {
+                    if (!chatbotWindow.contains(e.target) && !chatbotToggle.contains(e.target)) {
+                        chatbotWindow.classList.add('hidden');
+                    }
+                });
+
+                // Handle enter key in chatbot input
+                chatbotInput.addEventListener('keypress', (e) => {
+                    if (e.key === 'Enter') {
+                        handleChatbotSubmit();
+                    }
+                });
+
+                // Handle send button click
+                chatbotSend.addEventListener('click', handleChatbotSubmit);
+
+                // Initialize with default quick actions
+                updateQuickActions(['Services', 'Pricing', 'Contact', 'Process']);
+            }
+
+            // Enhanced form handling for mobile
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                // Add real-time validation with mobile-friendly feedback
+                document.querySelectorAll('#contactForm input, #contactForm textarea').forEach(input => {
+                    input.addEventListener('blur', function() {
+                        if (!this.value && this.hasAttribute('required')) {
+                            this.classList.add('border-red-500');
+                        } else {
+                            this.classList.remove('border-red-500');
+                        }
+                    });
+                });
+                
+                contactForm.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    
+                    const submitBtn = this.querySelector('button[type="submit"]');
+                    const submitText = document.getElementById('submit-text');
+                    const spinner = document.getElementById('submit-spinner');
+                    const feedback = document.getElementById('form-feedback');
+                    
+                    // Show loading state
+                    submitText.textContent = 'Sending...';
+                    spinner.classList.remove('hidden');
+                    submitBtn.disabled = true;
+                    
+                    try {
+                        // For Netlify Forms
+                        const formData = new FormData(this);
+                        const response = await fetch('/', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                            body: new URLSearchParams(formData).toString()
+                        });
+                        
+                        if (response.ok) {
+                            feedback.textContent = 'Thank you! Your message has been sent. We\'ll contact you soon.';
+                            feedback.className = 'bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded-lg mb-4';
+                            feedback.classList.remove('hidden');
+                            this.reset();
+                        } else {
+                            throw new Error('Form submission failed');
+                        }
+                    } catch (error) {
+                        feedback.textContent = 'Sorry, there was an error sending your message. Please email us directly at info@coreedgeit.com';
+                        feedback.className = 'bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded-lg mb-4';
+                        feedback.classList.remove('hidden');
+                    } finally {
+                        submitText.textContent = 'Send Message';
+                        spinner.classList.add('hidden');
+                        submitBtn.disabled = false;
+                    }
+                });
+            }
+
+            // Newsletter form handling
+            const newsletterForm = document.getElementById('newsletter-form');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    
+                    const submitBtn = this.querySelector('button[type="submit"]');
+                    const submitText = document.getElementById('newsletter-text');
+                    const spinner = document.getElementById('newsletter-spinner');
+                    
+                    // Show loading state
+                    submitText.textContent = 'Subscribing...';
+                    spinner.classList.remove('hidden');
+                    submitBtn.disabled = true;
+                    
+                    try {
+                        // For Netlify Forms
+                        const formData = new FormData(this);
+                        const response = await fetch('/', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                            body: new URLSearchParams(formData).toString()
+                        });
+                        
+                        if (response.ok) {
+                            // Show success message
+                            const successMsg = document.createElement('div');
+                            successMsg.className = 'bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded-lg mt-4';
+                            successMsg.textContent = 'Thank you for subscribing to our newsletter!';
+                            this.parentNode.appendChild(successMsg);
+                            this.reset();
+                            
+                            // Remove success message after 5 seconds
+                            setTimeout(() => {
+                                successMsg.remove();
+                            }, 5000);
+                        } else {
+                            throw new Error('Newsletter subscription failed');
+                        }
+                    } catch (error) {
+                        const errorMsg = document.createElement('div');
+                        errorMsg.className = 'bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded-lg mt-4';
+                        errorMsg.textContent = 'Sorry, there was an error with your subscription. Please try again.';
+                        this.parentNode.appendChild(errorMsg);
+                        
+                        setTimeout(() => {
+                            errorMsg.remove();
+                        }, 5000);
+                    } finally {
+                        submitText.textContent = 'Subscribe Now';
+                        spinner.classList.add('hidden');
+                        submitBtn.disabled = false;
+                    }
+                });
+            }
+
+            // Handle orientation changes
+            window.addEventListener('orientationchange', function() {
+                // Close modals on orientation change
+                mobileMenu.classList.add('hidden');
+                if (chatbotWindow) chatbotWindow.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            });
+        });
+    </script>
+</body>
+</html>

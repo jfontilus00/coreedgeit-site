@@ -1,0 +1,143 @@
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: 'Create {{collection}} "{{slug}}"'
+    update: 'Update {{collection}} "{{slug}}"'
+    delete: 'Delete {{collection}} "{{slug}}"'
+    uploadMedia: '[skip ci] Upload "{{path}}"'
+    deleteMedia: '[skip ci] Delete "{{path}}"'
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "pages"
+    label: "Pages"
+    files:
+      - name: "home"
+        label: "Home Page"
+        file: "_data/home.json"
+        fields:
+          - {label: "Hero Title", name: "hero_title", widget: "string"}
+          - {label: "Hero Description", name: "hero_description", widget: "text"}
+          - {label: "Hero Button 1 Text", name: "hero_btn1_text", widget: "string"}
+          - {label: "Hero Button 2 Text", name: "hero_btn2_text", widget: "string"}
+          - {label: "Hero Background Image", name: "hero_bg_image", widget: "image"}
+          - label: "Services Overview"
+            name: "services_overview"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Icon", name: "icon", widget: "string"}
+
+      - name: "services"
+        label: "Services Page"
+        file: "_data/services.json"
+        fields:
+          - {label: "Page Title", name: "page_title", widget: "string"}
+          - {label: "Page Description", name: "page_description", widget: "text"}
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Icon", name: "icon", widget: "string"}
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                fields:
+                  - {label: "Feature", name: "feature", widget: "string"}
+          - label: "Service Packages"
+            name: "service_packages"
+            widget: "list"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Price", name: "price", widget: "string"}
+              - {label: "Popular", name: "popular", widget: "boolean"}
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                fields:
+                  - {label: "Feature", name: "feature", widget: "string"}
+
+      - name: "automation"
+        label: "Automation Page"
+        file: "_data/automation.json"
+        fields:
+          - {label: "Page Title", name: "page_title", widget: "string"}
+          - {label: "Page Description", name: "page_description", widget: "text"}
+          - label: "Automation Services"
+            name: "automation_services"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Icon", name: "icon", widget: "string"}
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                fields:
+                  - {label: "Feature", name: "feature", widget: "string"}
+
+      - name: "about"
+        label: "About Page"
+        file: "_data/about.json"
+        fields:
+          - {label: "Hero Title", name: "hero_title", widget: "string"}
+          - {label: "Hero Description", name: "hero_description", widget: "text"}
+          - {label: "Story Title", name: "story_title", widget: "string"}
+          - {label: "Story Content", name: "story_content", widget: "markdown"}
+          - {label: "Vision Title", name: "vision_title", widget: "string"}
+          - {label: "Vision Content", name: "vision_content", widget: "markdown"}
+
+      - name: "team"
+        label: "Team Members"
+        file: "_data/team.json"
+        fields:
+          - label: "Team Members"
+            name: "team_members"
+            widget: "list"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Role", name: "role", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Photo", name: "photo", widget: "image"}
+
+      - name: "contact"
+        label: "Contact Page"
+        file: "_data/contact.json"
+        fields:
+          - {label: "Page Title", name: "page_title", widget: "string"}
+          - {label: "Page Description", name: "page_description", widget: "text"}
+          - {label: "Phone", name: "phone", widget: "string"}
+          - {label: "Email", name: "email", widget: "string"}
+          - {label: "Address", name: "address", widget: "text"}
+          - {label: "Business Hours", name: "business_hours", widget: "text"}
+
+      - name: "blog"
+        label: "Blog Settings"
+        file: "_data/blog.json"
+        fields:
+          - {label: "Page Title", name: "page_title", widget: "string"}
+          - {label: "Page Description", name: "page_description", widget: "text"}
+          - {label: "Newsletter CTA Title", name: "newsletter_cta_title", widget: "string"}
+          - {label: "Newsletter CTA Description", name: "newsletter_cta_description", widget: "text"}
+
+  - name: "blog_posts"
+    label: "Blog Posts"
+    folder: "posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Publish Date", name: "date", widget: "datetime"}
+      - {label: "Featured Image", name: "featured_image", widget: "image"}
+      - {label: "Excerpt", name: "excerpt", widget: "text"}
+      - {label: "Category", name: "category", widget: "string"}
+      - {label: "Reading Time", name: "reading_time", widget: "string"}
+      - {label: "Featured Post", name: "featured", widget: "boolean", default: false}
+      - {label: "Body", name: "body", widget: "markdown"}
