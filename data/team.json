@@ -1,5 +1,42 @@
 {
   "page_title": "Our Team",
-  "page_description": "Meet the experts behind CoreEdge II",
-  "members": []
+  "page_description": "Meet the experts behind CoreEdge IT",
+  "members": [
+    {
+      "name": "Jackson Fontilus",
+      "role": "Co-Founder & Virtualization Specialist",
+      "description": "15+ years in enterprise virtualization solutions with Fortune 500 experience.",
+      "photo": "/images/uploads/jackson-fontilus.jpg"
+    },
+    {
+      "name": "Steven Young",
+      "role": "Co-Founder & Solutions Architect",
+      "description": "Broadcast systems expert with extensive media industry background.",
+      "photo": "/images/uploads/steven-young.jpg"
+    },
+    {
+      "name": "Romain Rocher",
+      "role": "Co-Founder & Cybersecurity Advisor",
+      "description": "DevSecOps advocate and certified penetration testing specialist.",
+      "photo": "/images/uploads/romain-rocher.jpg"
+    },
+    {
+      "name": "Sam Sedicias",
+      "role": "Head of Project Delivery",
+      "description": "Former media project manager with extensive large-scale deployment experience.",
+      "photo": "/images/uploads/sam-sedicias.jpg"
+    },
+    {
+      "name": "Elise Moreau",
+      "role": "Client Relations Director",
+      "description": "Bilingual account management specialist focused on client success.",
+      "photo": "/images/uploads/elise-moreau.jpg"
+    },
+    {
+      "name": "Daniel Wu",
+      "role": "Data & Reporting Specialist",
+      "description": "Advanced analytics and automated infrastructure reporting expert.",
+      "photo": "/images/uploads/daniel-wu.jpg"
+    }
+  ]
 }
