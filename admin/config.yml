@@ -18,6 +18,8 @@ collections:
       - name: "home"
         label: "Home Page"
         file: "_data/home.json"
+        editor:
+          preview: true
         fields:
           - {label: "Hero Title", name: "hero_title", widget: "string"}
           - {label: "Hero Description", name: "hero_description", widget: "text"}
@@ -35,6 +37,8 @@ collections:
       - name: "services"
         label: "Services Page"
         file: "_data/services.json"
+        editor:
+          preview: true
         fields:
           - {label: "Page Title", name: "page_title", widget: "string"}
           - {label: "Page Description", name: "page_description", widget: "text"}
@@ -67,6 +71,8 @@ collections:
       - name: "automation"
         label: "Automation Page"
         file: "_data/automation.json"
+        editor:
+          preview: true
         fields:
           - {label: "Page Title", name: "page_title", widget: "string"}
           - {label: "Page Description", name: "page_description", widget: "text"}
@@ -86,6 +92,8 @@ collections:
       - name: "about"
         label: "About Page"
         file: "_data/about.json"
+        editor:
+          preview: true
         fields:
           - {label: "Hero Title", name: "hero_title", widget: "string"}
           - {label: "Hero Description", name: "hero_description", widget: "text"}
@@ -97,9 +105,11 @@ collections:
       - name: "team"
         label: "Team Members"
         file: "_data/team.json"
+        editor:
+          preview: true
         fields:
           - label: "Team Members"
-            name: "team_members"
+            name: "members"
             widget: "list"
             fields:
               - {label: "Name", name: "name", widget: "string"}
@@ -110,6 +120,8 @@ collections:
       - name: "contact"
         label: "Contact Page"
         file: "_data/contact.json"
+        editor:
+          preview: true
         fields:
           - {label: "Page Title", name: "page_title", widget: "string"}
           - {label: "Page Description", name: "page_description", widget: "text"}
@@ -121,6 +133,8 @@ collections:
       - name: "blog"
         label: "Blog Settings"
         file: "_data/blog.json"
+        editor:
+          preview: true
         fields:
           - {label: "Page Title", name: "page_title", widget: "string"}
           - {label: "Page Description", name: "page_description", widget: "text"}
@@ -132,6 +146,8 @@ collections:
     folder: "posts"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    editor:
+      preview: true
     fields:
       - {label: "Title", name: "title", widget: "string"}
       - {label: "Publish Date", name: "date", widget: "datetime"}
